@@ -1,0 +1,6 @@
+{
+  "name": "OrderWise Assistant",
+  "description": "OrderWise Assistant — Customer order tracking, admin fulfillment console, real-time notifications, and AI Order Status Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
